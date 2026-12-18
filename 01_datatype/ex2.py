@@ -50,3 +50,19 @@ print(float(10))
 print(int(3.14))
 print(float("3.14"))
 print(int("100"))
+
+a, b = 2, 3
+a, b = b, a
+print(a, b, sep=",") # 3,2
+print(a, end="|")
+print(b)
+
+a = list(map(int, ['1', '2', '3']))
+print(a)
+print(1 == 0)
+b = '12345647'
+print(b.index('7'))
+
+nums = [5,3, 1, 6, 6,3, 2,4, 1, 1, 5, 2, 55,65,45,4,3,11,8]
+s = set(nums)
+print(s)

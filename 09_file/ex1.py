@@ -3,7 +3,7 @@
 import os
 
 # 이 파일이 있는 폴더 기준으로 경로 만들기
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+BASE_DIR = os.path.dirname(os.path.abspath(__file__)) #절대경로 이동 후 dirname으로 디렉토리 명
 print(BASE_DIR)
 
 FILE_PATH = os.path.join(BASE_DIR, "test.txt")
@@ -70,6 +70,10 @@ with open(FILE_PATH, "r", encoding="utf-8") as f:
 with open(FILE_PATH, "r", encoding="utf-8") as f:
     for line in f:                      # 파일 객체의 반복자 이용 (가장 많이 쓰임)
         print(line)             # 줄바꿈 제거
+        
+with open(FILE_PATH, 'w', encoding="utf-8") as f:
+    for line in f:
+        print(line)
 
 
 # ===========================================================

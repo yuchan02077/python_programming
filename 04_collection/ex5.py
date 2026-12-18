@@ -150,3 +150,4 @@ print("art" in d)
 
 print(90 in d.values())
 print(100 in d.values())
+print(type((1,)))

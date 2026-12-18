@@ -216,3 +216,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Large local model weights (keep out of Git; over GitHub's 100 MB limit)
+14_ai/14_ai/model/my_image_model/model.safetensors
+14_ai/14_ai/model/my_text_generation_model/model.safetensors

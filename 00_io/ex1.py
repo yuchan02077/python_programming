@@ -33,3 +33,6 @@ print(a, b)
 # 리스트로 변환
 a = list(map(int, input().split()))
 print(a)
+
+b = input().split()
+print(b)

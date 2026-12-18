@@ -46,10 +46,10 @@ print(f"{name.upper()}")
 
 pi = 3.141592
 print(f"{pi:.3f}")
-print(f"{pi:.0f}")
+print(f"{pi:.0f}") #f-string에서는 중괄호 내에서 :를 통해 소수점을 나타냄.
 
-num = 123456789
+num = 1234567890
 print(f"{num:,}")
-print(f"{num:15d}")
-print(f"{num:<15d}")
+print(f"{num:15d}") #그냥 d는 오른쪽 정렬(15d는 15칸에 맞춰서 정렬 즉 -----12334567890)
+print(f"{num:<15d}") #왼쪽 정렬
 print(f"{num:15,d}") 

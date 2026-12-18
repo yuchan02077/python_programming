@@ -97,3 +97,6 @@ data = "   kim   lee   park   choi   "
 names = data.split()
 print(names)                    # ✅ 리스트 출력
 print(" ".join(names))          # ✅ "kim lee park choi" 출력
+
+a, b, c = input().split()
+print(len(a), len(b), len(c))
